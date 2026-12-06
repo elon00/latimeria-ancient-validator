@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms latimeria_ancient_validator_reentrancy_blocked
+#print axioms latimeria_ancient_validator_underpaid_rejected
+#print axioms latimeria_ancient_validator_zero_owner_rejected
+#print axioms latimeria_ancient_validator_mint_preserves_cap
+#print axioms latimeria_ancient_validator_mint_conserves_supply_diff
+end LeanVerify
